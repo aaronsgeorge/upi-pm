@@ -1,0 +1,36 @@
+<svg width="360" height="640" viewBox="0 0 360 640" xmlns="http://www.w3.org/2000/svg">
+  <rect width="360" height="640" fill="#F9FAFB"></rect>
+  
+  <!-- Error Icon -->
+  <circle cx="180" cy="120" r="40" fill="#FEE2E2"></circle>
+  <line x1="160" y1="100" x2="200" y2="140" stroke="#DC2626" stroke-width="6"></line>
+  <line x1="200" y1="100" x2="160" y2="140" stroke="#DC2626" stroke-width="6"></line>
+  
+  <!-- Title -->
+  <text x="180" y="200" text-anchor="middle" font-size="20" font-weight="bold" fill="#111827">
+    Payment Failed
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="180" y="230" text-anchor="middle" font-size="14" fill="#6B7280">
+    Bank server unavailable
+  </text>
+  
+  <!-- Refund Info -->
+  <rect x="40" y="260" width="280" height="60" rx="8" fill="#E5E7EB"></rect>
+  <text x="180" y="295" text-anchor="middle" font-size="14" fill="#374151">
+    ₹500 will be refunded within 24 hrs
+  </text>
+  
+  <!-- Retry Button -->
+  <rect x="40" y="340" width="280" height="50" rx="8" fill="#2563EB"></rect>
+  <text x="180" y="370" text-anchor="middle" font-size="16" fill="white" font-weight="bold">
+    Retry Payment
+  </text>
+  
+  <!-- Switch Button -->
+  <rect x="40" y="410" width="280" height="50" rx="8" stroke="#2563EB" fill="white" stroke-width="2"></rect>
+  <text x="180" y="440" text-anchor="middle" font-size="16" fill="#2563EB" font-weight="bold">
+    Switch Method
+  </text>
+</svg>

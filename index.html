@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PM Portfolio — Aaron S George</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f9fafb;
+      color: #111;
+      transition: background 0.3s, color 0.3s;
+    }
+    body.dark {
+      background: #0f172a;
+      color: #f1f5f9;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      background: #fff;
+      border-bottom: 1px solid #e2e8f0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      transition: background 0.3s;
+    }
+    body.dark header {
+      background: #1e293b;
+      border-color: #334155;
+    }
+    nav a {
+      margin-left: 1rem;
+      text-decoration: none;
+      color: inherit;
+      font-weight: 500;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .icon-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.25rem;
+      margin-left: 1rem;
+    }
+    section {
+      max-width: 900px;
+      margin: 4rem auto;
+      padding: 0 1rem;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    .card img {
+  width: 50%;      /* make the image stretch across card */
+  max-width: 100%;  /* prevent overflow */
+  height: auto;     /* keep aspect ratio */
+  border-radius: 8px; /* optional, matches card style */
+  display: block;
+  margin: 0 auto;
+}
+    body.dark .card {
+      background: #1e293b;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      border-top: 1px solid #e2e8f0;
+      transition: background 0.3s;
+    }
+    body.dark footer {
+      border-color: #334155;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div><strong>Aaron S George — PM Portfolio</strong></div>
+    <nav>
+      <a href="#prd">PRD</a>
+      <a href="#wireframe">Wireframe</a>
+      <a href="#teardown">Teardown</a>
+      <button id="themeToggle" class="icon-btn">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="prd">
+      <h2>PRD — Fixing UPI Payment Failures</h2>
+      <div class="card">
+        <h3>Problem</h3>
+        <p>We’ve all been there — you try paying with UPI, it fails, and all you see is a red “Transaction Failed” message. No clue why it failed, whether your money is safe, or what you should do next. This not only frustrates users but also makes them lose trust in the app, and many just give up or flood support with queries.</p>
+      </div>
+      <div class="card">
+        <h3>Goal</h3>
+        <ul>
+          <li>A clear explanation of what went wrong.</li>
+          <li>A simple way to retry without fear of double charges.</li>
+          <li>A safe backup option if retry doesn’t work.</li>
+          <li>Peace of mind about refunds.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Solution Proposal</h3>
+        <ul>
+          <li>Show why the payment failed (e.g., bank downtime, poor internet).</li>
+          <li>Add a Retry Payment button with a short timer so users know when it’s safe to try again.</li>
+          <li>Give a Switch Method option to pay through another UPI ID, card, or wallet.</li>
+          <li>Reassure users upfront: “₹500 will be refunded within 24 hrs.”</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Success Metrics</h3>
+        <ul>
+          <li>-15% cancellations</li>
+          <li>-20% refund queries</li>
+          <li>+10% NPS around payments</li>
+          <li>-25% panic retries</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="wireframe">
+      <h2>Wireframes</h2>
+      <div class="card">
+        <h3>Payment Failed Screen</h3>
+        <img src="failed.svg" alt="failed">
+        <p>Figma Prototype Link:<a href="https://www.figma.com/design/uOHlSOElvaUU7ImFFcE9ae/Untitled?node-id=0-1&t=s6QQSGuPRERyXDOM-1" target="_blank">View Figma Prototype</a></p>
+      </div>
+      <div class="card">
+        <h3>Retry in Progress Screen</h3>
+        <img src="retry.svg" alt="retry">
+        <p>Figma Prototype Link:<a href="https://www.figma.com/design/WHp9p1bWq93OLCEr1nMqwH/Untitled?node-id=0-1&t=s6QQSGuPRERyXDOM-1" target="_blank">View Figma Prototype</a></p>
+      </div>
+    </section>
+
+    <section id="teardown">
+      <h2>Teardown Slide</h2>
+      <div class="card">
+        <h3>Pain</h3>
+        <p>Users panic when payments fail. No clarity → repeat retries or abandoned transactions. Support gets swamped with refund queries.</p>
+      </div>
+      <div class="card">
+        <h3>Approach</h3>
+        <p>Clear reason for failure. Retry flow with countdown. Easy fallback option. Instant refund reassurance.</p>
+      </div>
+      <div class="card">
+        <h3>Impact</h3>
+        <p>Trust restored. Fewer cancellations (-15%). Fewer refund queries (-20%). More users stick with the app (+10% NPS).</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Aaron George</p>
+  </footer>
+
+  <script>
+    // Smooth scrolling
+    document.querySelectorAll('nav a').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+
+    // Dark mode toggle
+    const toggleBtn = document.getElementById('themeToggle');
+    const body = document.body;
+
+    function setTheme(dark) {
+      if (dark) {
+        body.classList.add('dark');
+        toggleBtn.textContent = '🌞';
+        localStorage.setItem('theme', 'dark');
+      } else {
+        body.classList.remove('dark');
+        toggleBtn.textContent = '🌙';
+        localStorage.setItem('theme', 'light');
+      }
+    }
+
+    toggleBtn.addEventListener('click', () => {
+      setTheme(!body.classList.contains('dark'));
+    });
+
+    if (localStorage.getItem('theme') === 'dark') {
+      setTheme(true);
+    }
+
+    // Reveal on scroll
+    const sections = document.querySelectorAll('section');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    sections.forEach(sec => observer.observe(sec));
+  </script>
+</body>
+</html>
